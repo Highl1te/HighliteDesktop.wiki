@@ -89,7 +89,7 @@ HighLiteDesktop is an Electron-based desktop client for the Highspell game, feat
 ---
 
 ## License
-See `LICENSE` file for details.
+See [LICENSE](https://github.com/Highl1te/HighliteDesktop/blob/main/LICENSE)file for details.
 
 ---
 
