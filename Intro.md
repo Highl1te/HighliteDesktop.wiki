@@ -12,7 +12,7 @@ HighLiteDesktop is an Electron-based desktop client for the Highspell game, feat
   - **highlite/core/**: Core classes and interfaces for plugin management, game hooks, and global state.
   - **highlite/plugins/**: All game and UI plugins (e.g., InventoryTooltips, CoinCounter, PMAlerts, etc.).
   - **helpers/**: Utility modules for IndexedDB, world selection, titlebar, user management, etc.
-  - **static/**: CSS and icons for UI styling.
+  - **static/**: CSS and icons for Global highlite UI styling.
 
 ---
 
